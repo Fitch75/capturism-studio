@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Capturism — Café & Photo Studio · Paris 6e</title>
+    <meta name="description" content="A minimalist café paired with a self-service photo studio in the heart of Saint-Germain-des-Prés, Paris 6e. Specialty coffee, professional lighting, zero experience needed.">
+    <meta name="theme-color" content="#FAFAF8">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Capturism — Café & Photo Studio · Paris 6e">
+    <meta property="og:description" content="Sip. Shoot. Repeat. A minimalist café paired with a self-service photo studio in Saint-Germain-des-Prés.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://capturism.studio">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1604076913837-52ab5f7c1ac4?w=1200&h=630&fit=crop&q=80">
+    <meta property="og:locale" content="fr_FR">
+    <meta property="og:site_name" content="Capturism Studio">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Capturism — Café & Photo Studio · Paris 6e">
+    <meta name="twitter:description" content="Sip. Shoot. Repeat. Specialty coffee & self-service photo studio.">
+    <meta name="twitter:image" content="https://images.unsplash.com/photo-1604076913837-52ab5f7c1ac4?w=1200&h=630&fit=crop&q=80">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'><circle cx='20' cy='20' r='18' fill='none' stroke='%231A1A1A' stroke-width='2'/><circle cx='20' cy='20' r='7' fill='none' stroke='%231A1A1A' stroke-width='2'/><line x1='20' y1='2' x2='20' y2='13' stroke='%231A1A1A' stroke-width='1.5'/><line x1='20' y1='27' x2='20' y2='38' stroke='%231A1A1A' stroke-width='1.5'/><line x1='2' y1='20' x2='13' y2='20' stroke='%231A1A1A' stroke-width='1.5'/><line x1='27' y1='20' x2='38' y2='20' stroke='%231A1A1A' stroke-width='1.5'/></svg>">
+    <link rel="apple-touch-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'><rect width='180' height='180' fill='%23FAFAF8'/><circle cx='90' cy='90' r='60' fill='none' stroke='%231A1A1A' stroke-width='4'/><circle cx='90' cy='90' r='22' fill='none' stroke='%231A1A1A' stroke-width='4'/><line x1='90' y1='30' x2='90' y2='68' stroke='%231A1A1A' stroke-width='3'/><line x1='90' y1='112' x2='90' y2='150' stroke='%231A1A1A' stroke-width='3'/><line x1='30' y1='90' x2='68' y2='90' stroke='%231A1A1A' stroke-width='3'/><line x1='112' y1='90' x2='150' y2='90' stroke='%231A1A1A' stroke-width='3'/></svg>">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- ============================================
+         HEADER
+         ============================================ -->
+    <header class="header">
+        <div class="header-inner">
+            <a href="#" class="logo" aria-label="Capturism Home">
+                <!-- LOGO: Lens crosshair — minimalist version -->
+                <svg class="logo-icon" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="20" cy="20" r="18" stroke="currentColor" stroke-width="1.5"/>
+                    <circle cx="20" cy="20" r="7" stroke="currentColor" stroke-width="1.5"/>
+                    <line x1="20" y1="2" x2="20" y2="13" stroke="currentColor" stroke-width="1.2"/>
+                    <line x1="20" y1="27" x2="20" y2="38" stroke="currentColor" stroke-width="1.2"/>
+                    <line x1="2" y1="20" x2="13" y2="20" stroke="currentColor" stroke-width="1.2"/>
+                    <line x1="27" y1="20" x2="38" y2="20" stroke="currentColor" stroke-width="1.2"/>
+                </svg>
+                <span class="logo-wordmark">Capturism</span>
+            </a>
+            <nav class="nav">
+                <a href="#about">About</a>
+                <a href="#cafe">Café</a>
+                <a href="#studio">Studio</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#book">Booking</a>
+            </nav>
+            <div class="header-right">
+                <span class="header-location">Paris 6<sup>e</sup></span>
+                <a href="#book" class="btn btn--dark">Reserve</a>
+            </div>
+            <button class="menu-toggle" aria-label="Menu">
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile nav -->
+    <div class="mobile-nav">
+        <div class="mobile-nav-top">
+            <svg class="logo-icon" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="20" cy="20" r="18" stroke="currentColor" stroke-width="1.5"/>
+                <circle cx="20" cy="20" r="7" stroke="currentColor" stroke-width="1.5"/>
+                <line x1="20" y1="2" x2="20" y2="13" stroke="currentColor" stroke-width="1.2"/>
+                <line x1="20" y1="27" x2="20" y2="38" stroke="currentColor" stroke-width="1.2"/>
+                <line x1="2" y1="20" x2="13" y2="20" stroke="currentColor" stroke-width="1.2"/>
+                <line x1="27" y1="20" x2="38" y2="20" stroke="currentColor" stroke-width="1.2"/>
+            </svg>
+        </div>
+        <a href="#about">About</a>
+        <a href="#cafe">Café</a>
+        <a href="#studio">Studio</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#book" class="btn btn--dark">Reserve a Session</a>
+    </div>
+
+    <!-- ============================================
+         HERO
+         ============================================ -->
+    <section id="home" class="hero">
+        <div class="hero-inner">
+            <div class="hero-text">
+                <span class="hero-label">Café & Self-Service Photo Studio · Paris 6<sup>e</sup></span>
+                <h1>Sip. Shoot.<br>Repeat.</h1>
+                <p class="hero-desc">A minimalist café paired with a fully equipped self-service photo studio in Saint-Germain-des-Prés. No photographer needed — just book, walk in, and create.</p>
+                <div class="hero-btns">
+                    <a href="#book" class="btn btn--dark">Book the Studio</a>
+                    <a href="#cafe" class="btn btn--outline">Visit the Café</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         IMAGE STRIP — Full-bleed horizontal scroll
+         ============================================ -->
+    <section class="image-strip">
+        <div class="strip-track">
+            <a href="#cafe" class="strip-item">
+                <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=800&h=1050&fit=crop&q=80" alt="Coffee being poured in minimalist café">
+                <div class="strip-overlay">
+                    <span class="strip-label">The Café</span>
+                    <span class="strip-arrow">→</span>
+                </div>
+            </a>
+            <a href="#studio" class="strip-item">
+                <img src="https://images.unsplash.com/photo-1604076913837-52ab5f7c1ac4?w=800&h=1050&fit=crop&q=80" alt="Photo studio with professional lighting">
+                <div class="strip-overlay">
+                    <span class="strip-label">The Studio</span>
+                    <span class="strip-arrow">→</span>
+                </div>
+            </a>
+            <a href="#gallery" class="strip-item">
+                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=800&h=1050&fit=crop&q=80" alt="Editorial portrait shot in studio">
+                <div class="strip-overlay">
+                    <span class="strip-label">Portraits</span>
+                    <span class="strip-arrow">→</span>
+                </div>
+            </a>
+            <a href="#cafe" class="strip-item">
+                <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=800&h=1050&fit=crop&q=80" alt="Latte art on marble table">
+                <div class="strip-overlay">
+                    <span class="strip-label">Specialty Coffee</span>
+                    <span class="strip-arrow">→</span>
+                </div>
+            </a>
+            <a href="#gallery" class="strip-item">
+                <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=800&h=1050&fit=crop&q=80" alt="Fashion portrait with dramatic lighting">
+                <div class="strip-overlay">
+                    <span class="strip-label">Editorial</span>
+                    <span class="strip-arrow">→</span>
+                </div>
+            </a>
+            <a href="#studio" class="strip-item">
+                <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=800&h=1050&fit=crop&q=80" alt="Camera on tripod in studio">
+                <div class="strip-overlay">
+                    <span class="strip-label">Equipment</span>
+                    <span class="strip-arrow">→</span>
+                </div>
+            </a>
+            <a href="#cafe" class="strip-item">
+                <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=800&h=1050&fit=crop&q=80" alt="Pour over coffee brewing">
+                <div class="strip-overlay">
+                    <span class="strip-label">Slow Coffee</span>
+                    <span class="strip-arrow">→</span>
+                </div>
+            </a>
+        </div>
+        <div class="strip-hint">
+            <span>Drag to explore</span>
+            <svg width="20" height="10" viewBox="0 0 20 10"><path d="M0 5h16M12 1l4 4-4 4" stroke="currentColor" stroke-width="1.2" fill="none"/></svg>
+        </div>
+    </section>
+
+    <!-- ============================================
+         ABOUT
+         ============================================ -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-top">
+                <span class="label">About</span>
+                <h2>Two worlds,<br>one address.</h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-concept">
+                    <div class="concept-icon">
+                        <svg viewBox="0 0 32 32" fill="none"><path d="M4 12h20v12a4 4 0 01-4 4H8a4 4 0 01-4-4V12z" stroke="currentColor" stroke-width="1.5"/><path d="M24 14h2a3 3 0 010 6h-2" stroke="currentColor" stroke-width="1.5"/><path d="M10 4v4M14 2v6M18 4v4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                    </div>
+                    <h3>The Café</h3>
+                    <p>Specialty coffee from a Parisian micro-roaster. Matcha, pastries, tartines. A space designed for lingering — before or after your shoot.</p>
+                </div>
+                <div class="about-divider"></div>
+                <div class="about-concept">
+                    <div class="concept-icon">
+                        <svg viewBox="0 0 32 32" fill="none"><rect x="3" y="8" width="26" height="18" rx="3" stroke="currentColor" stroke-width="1.5"/><circle cx="16" cy="17" r="5" stroke="currentColor" stroke-width="1.5"/><circle cx="16" cy="17" r="2" stroke="currentColor" stroke-width="1"/><rect x="11" y="5" width="10" height="3" rx="1" stroke="currentColor" stroke-width="1.2"/></svg>
+                    </div>
+                    <h3>The Studio</h3>
+                    <p>85m² of professional lighting, backdrops, and gear — entirely self-service. Book a slot, step in, shoot. No experience needed.</p>
+                </div>
+            </div>
+            <div class="about-tagline">
+                <p>Walk in for a flat white. Stay to shoot your next portfolio.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         CAFÉ — Full section
+         ============================================ -->
+    <section id="cafe" class="cafe">
+        <div class="container">
+            <div class="cafe-layout">
+                <div class="cafe-visual">
+                    <div class="cafe-img-main">
+                        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=800&h=1000&fit=crop&q=80" alt="Barista pouring latte art">
+                    </div>
+                    <div class="cafe-img-stack">
+                        <div class="cafe-img-sm">
+                            <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=500&h=600&fit=crop&q=80" alt="Flat white on marble">
+                        </div>
+                        <div class="cafe-img-sm">
+                            <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=500&h=600&fit=crop&q=80" alt="Pour over coffee">
+                        </div>
+                    </div>
+                    <div class="cafe-badge">Open 7/7 · 8h–20h</div>
+                </div>
+                <div class="cafe-content">
+                    <span class="label">The Café</span>
+                    <h2>More than<br>just coffee.</h2>
+                    <p class="cafe-desc">Every cup is brewed with beans from <em>Belleville Brûlerie</em>. The food is simple, seasonal, and made to share. Whether you're here to fuel a shoot or just to sit — you belong.</p>
+
+                    <div class="menu">
+                        <h4 class="menu-heading">Our Highlights</h4>
+                        <div class="menu-item"><span class="menu-name">Flat White</span><span class="menu-dots"></span><span class="menu-price">4.50€</span></div>
+                        <div class="menu-item"><span class="menu-name">Matcha Latte</span><span class="menu-dots"></span><span class="menu-price">5.50€</span></div>
+                        <div class="menu-item"><span class="menu-name">Chai Oat Latte</span><span class="menu-dots"></span><span class="menu-price">5.00€</span></div>
+                        <div class="menu-item highlight"><span class="menu-name">Tartine Avocat</span><span class="menu-dots"></span><span class="menu-price">9.50€</span></div>
+                        <div class="menu-item"><span class="menu-name">Granola Bowl</span><span class="menu-dots"></span><span class="menu-price">8.00€</span></div>
+                        <div class="menu-item"><span class="menu-name">Banana Bread</span><span class="menu-dots"></span><span class="menu-price">4.00€</span></div>
+                        <div class="menu-item"><span class="menu-name">Carrot Cake</span><span class="menu-dots"></span><span class="menu-price">5.50€</span></div>
+                    </div>
+                    <p class="menu-note">Full menu available in-store · Oat, soy & almond milk at no extra charge</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         HOW IT WORKS
+         ============================================ -->
+    <section class="how-it-works">
+        <div class="container">
+            <div class="hiw-header">
+                <span class="label">How It Works</span>
+                <h2>Three steps.<br>That's it.</h2>
+            </div>
+            <div class="hiw-steps">
+                <div class="hiw-step">
+                    <div class="step-num">01</div>
+                    <div class="step-content">
+                        <h4>Book online</h4>
+                        <p>Pick a 30-min, 1-hour, or 2-hour slot. Choose your date. Done in under a minute.</p>
+                    </div>
+                </div>
+                <div class="hiw-connector"></div>
+                <div class="hiw-step">
+                    <div class="step-num">02</div>
+                    <div class="step-content">
+                        <h4>Walk in & set up</h4>
+                        <p>Arrive at Capturism. Grab a coffee from the café. Head into the studio — your lighting preset is already loaded.</p>
+                    </div>
+                </div>
+                <div class="hiw-connector"></div>
+                <div class="hiw-step">
+                    <div class="step-num">03</div>
+                    <div class="step-content">
+                        <h4>Shoot & go</h4>
+                        <p>Use the wireless remote, self-timer, or bring a friend. Review on-screen, wrap up, and leave with your images.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         STUDIO
+         ============================================ -->
+    <section id="studio" class="studio">
+        <div class="container">
+            <span class="label">The Studio</span>
+            <h2>Self-service.<br>Professional grade.</h2>
+            <div class="studio-hero-img">
+                <img src="https://images.unsplash.com/photo-1604076913837-52ab5f7c1ac4?w=1400&h=700&fit=crop&q=80" alt="Photo studio with professional lighting on concrete floor">
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <span class="feature-num">01</span>
+                    <h4>Lighting Presets</h4>
+                    <p>One-touch scenes — portrait, editorial, product, moody. All adjustable via our tablet controller.</p>
+                </div>
+                <div class="feature-card">
+                    <span class="feature-num">02</span>
+                    <h4>Backdrops & Props</h4>
+                    <p>Concrete, seamless paper, fabric. Stools, mirrors, botanicals. Always curated, always clean.</p>
+                </div>
+                <div class="feature-card">
+                    <span class="feature-num">03</span>
+                    <h4>Tethered Shooting</h4>
+                    <p>Connect to our 27" screen. Review every shot in real time. Adjust and reshoot instantly.</p>
+                </div>
+                <div class="feature-card">
+                    <span class="feature-num">04</span>
+                    <h4>Solo-Friendly</h4>
+                    <p>Wireless remote, self-timer, tripod included. The whole studio is built for independence.</p>
+                </div>
+            </div>
+            <div class="studio-detail-imgs">
+                <div class="studio-detail-item">
+                    <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=600&h=700&fit=crop&q=80" alt="Camera on tripod with studio backdrop">
+                </div>
+                <div class="studio-detail-item">
+                    <img src="https://images.unsplash.com/photo-1493863641943-9b68992a8d07?w=600&h=700&fit=crop&q=80" alt="Studio lighting close-up">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         GALLERY — Horizontal strip
+         ============================================ -->
+    <section id="gallery" class="gallery-section">
+        <div class="container">
+            <div class="gallery-header">
+                <span class="label">Gallery</span>
+                <h2>Shot at Capturism.</h2>
+                <p>Real work from real sessions. Portraits, editorials, content — all created in our studio.</p>
+            </div>
+        </div>
+        <div class="gallery-strip">
+            <div class="gallery-strip-track">
+                <div class="gallery-strip-item"><img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=600&h=750&fit=crop&q=80" alt="Editorial portrait"></div>
+                <div class="gallery-strip-item"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&h=750&fit=crop&q=80" alt="Male portrait"></div>
+                <div class="gallery-strip-item"><img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?w=600&h=750&fit=crop&q=80" alt="Fashion portrait"></div>
+                <div class="gallery-strip-item"><img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=600&h=750&fit=crop&q=80" alt="Portrait soft light"></div>
+                <div class="gallery-strip-item"><img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=600&h=750&fit=crop&q=80" alt="Minimalist portrait"></div>
+                <div class="gallery-strip-item"><img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=600&h=750&fit=crop&q=80" alt="Dramatic portrait"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         BOOKING
+         ============================================ -->
+    <section id="book" class="booking">
+        <div class="container">
+            <div class="booking-layout">
+                <div class="booking-info">
+                    <span class="label">Booking</span>
+                    <h2>Reserve<br>your session.</h2>
+                    <p>The café is walk-in only. The studio requires a booking — pick a slot, show up, create.</p>
+                    <div class="pricing-cards">
+                        <div class="price-card">
+                            <div class="price-top"><span class="price-dur">30 min</span><span class="price-amt">35€</span></div>
+                            <span class="price-use">Headshots, quick portraits</span>
+                        </div>
+                        <div class="price-card popular">
+                            <div class="price-flag">Most Popular</div>
+                            <div class="price-top"><span class="price-dur">1 hour</span><span class="price-amt">60€</span></div>
+                            <span class="price-use">Editorial, creative sessions</span>
+                        </div>
+                        <div class="price-card">
+                            <div class="price-top"><span class="price-dur">2 hours</span><span class="price-amt">100€</span></div>
+                            <span class="price-use">Campaigns, content days</span>
+                        </div>
+                    </div>
+                    <p class="price-incl">All sessions include: full lighting rig, backdrops, props, tethered shooting station, wireless remote.</p>
+                </div>
+                <div class="booking-form-wrap">
+                    <form class="booking-form" onsubmit="return false;">
+                        <div class="form-field">
+                            <label>Name</label>
+                            <input type="text" placeholder="Your full name">
+                        </div>
+                        <div class="form-field">
+                            <label>Email</label>
+                            <input type="email" placeholder="hello@email.com">
+                        </div>
+                        <div class="form-row">
+                            <div class="form-field">
+                                <label>Session</label>
+                                <select>
+                                    <option>30 min — 35€</option>
+                                    <option selected>1 hour — 60€</option>
+                                    <option>2 hours — 100€</option>
+                                </select>
+                            </div>
+                            <div class="form-field">
+                                <label>Date</label>
+                                <input type="date">
+                            </div>
+                        </div>
+                        <div class="form-field">
+                            <label>Message <span>(optional)</span></label>
+                            <textarea rows="3" placeholder="Tell us about your shoot..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn--dark btn--full">Request Booking →</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         FOOTER
+         ============================================ -->
+    <footer class="footer">
+        <div class="container">
+            <!-- Big footer logo mark -->
+            <div class="footer-hero">
+                <svg class="footer-mark" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="60" cy="60" r="56" stroke="currentColor" stroke-width="1"/>
+                    <circle cx="60" cy="60" r="22" stroke="currentColor" stroke-width="1"/>
+                    <line x1="60" y1="4" x2="60" y2="38" stroke="currentColor" stroke-width="0.8"/>
+                    <line x1="60" y1="82" x2="60" y2="116" stroke="currentColor" stroke-width="0.8"/>
+                    <line x1="4" y1="60" x2="38" y2="60" stroke="currentColor" stroke-width="0.8"/>
+                    <line x1="82" y1="60" x2="116" y2="60" stroke="currentColor" stroke-width="0.8"/>
+                </svg>
+                <span class="footer-hero-name">Capturism</span>
+                <span class="footer-hero-sub">Café & Photo Studio · Paris</span>
+            </div>
+            <div class="footer-main">
+                <div class="footer-col">
+                    <h6>Visit</h6>
+                    <p>12 Rue de Seine<br>75006 Paris, France</p>
+                    <p>Open 7/7 · 8h – 20h</p>
+                </div>
+                <div class="footer-col">
+                    <h6>Contact</h6>
+                    <a href="tel:+33123456789">+33 1 23 45 67 89</a>
+                    <a href="mailto:hello@capturism.studio">hello@capturism.studio</a>
+                </div>
+                <div class="footer-col">
+                    <h6>Social</h6>
+                    <a href="#">Instagram</a>
+                    <a href="#">TikTok</a>
+                    <a href="#">Pinterest</a>
+                </div>
+                <div class="footer-col">
+                    <h6>Navigate</h6>
+                    <a href="#about">About</a>
+                    <a href="#cafe">Café</a>
+                    <a href="#studio">Studio</a>
+                    <a href="#book">Booking</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Capturism Studio. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy</a>
+                    <a href="#">Terms</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to top -->
+    <button class="back-to-top" aria-label="Back to top">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 14V2M8 2L2 8M8 2l6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "Capturism Studio",
+        "description": "Minimalist café paired with a self-service photo studio in Paris 6e",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "12 Rue de Seine",
+            "addressLocality": "Paris",
+            "postalCode": "75006",
+            "addressCountry": "FR"
+        },
+        "telephone": "+33123456789",
+        "email": "hello@capturism.studio",
+        "openingHours": "Mo-Su 08:00-20:00",
+        "priceRange": "€€"
+    }
+    </script>
+
+    <script src="script.js"></script>
+</body>
+</html>
